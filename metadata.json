@@ -1,0 +1,5 @@
+{
+  "name": "MarketSentry AI",
+  "description": "实时财经新闻聚合器，使用 Gemini 分析市场影响评分 (1-10)，并将高优先级警报推送到飞书。",
+  "requestFramePermissions": []
+}
